@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Programs — Seanna Jackson Horsemanship</title>
+  <meta name="description" content="Private sessions, confidence building, and clinics with Seanna Jackson — professional horse trainer and holistic horsemanship coach.">
+  <meta name="theme-color" content="#0f0f0d">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Seanna Jackson</span>
+        <span class="brand__sub">Horsemanship</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="approach.html">Approach</a>
+        <a href="programs.html" class="is-active" aria-current="page">Programs</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm" href="contact.html">Book a Session</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Programs</p>
+        <h1>Ways to work together.</h1>
+        <p class="lede">
+          Sessions are held at the home barn and at partner facilities, with travel
+          available for larger bookings. Not sure where to start? Reach out — we'll
+          find the right fit.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <ul class="programs">
+          <li class="program">
+            <div class="program__head">
+              <h3>Private Sessions</h3>
+              <span class="program__meta">60–90 minutes</span>
+            </div>
+            <p>
+              One-on-one groundwork and ridden work, tailored to exactly where you
+              and your horse are today. Ideal for building a foundation or working
+              through a specific sticking point.
+            </p>
+          </li>
+
+          <li class="program">
+            <div class="program__head">
+              <h3>Confidence Building</h3>
+              <span class="program__meta">Ongoing</span>
+            </div>
+            <p>
+              For the anxious horse or the rider who's lost their nerve. We rebuild
+              trust in small, repeatable wins — at the trailer, in the arena, or
+              out on the trail.
+            </p>
+          </li>
+
+          <li class="program">
+            <div class="program__head">
+              <h3>Clinics &amp; Workshops</h3>
+              <span class="program__meta">Group · By booking</span>
+            </div>
+            <p>
+              Hands-on group days covering groundwork fundamentals, reading equine
+              body language, and building a calm, willing partner. Hosted at your
+              facility or ours.
+            </p>
+          </li>
+        </ul>
+
+        <p class="note">
+          Pricing depends on format and travel distance. Every booking starts with a
+          short conversation about you, your horse, and your goals.
+        </p>
+      </div>
+    </section>
+
+    <section class="band section--soft">
+      <div class="container band__inner">
+        <div>
+          <p class="eyebrow">Not sure which fits?</p>
+          <h2>Let's figure it out together.</h2>
+        </div>
+        <a class="btn btn--primary" href="contact.html">Ask a Question</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <p>&copy; 2026 Seanna Jackson Horsemanship. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="approach.html">Approach</a>
+        <a href="programs.html">Programs</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Seanna — Seanna Jackson Horsemanship</title>
+  <meta name="description" content="About Seanna Jackson: professional horse trainer and holistic horsemanship coach working with spooky, shut-down, and green horses.">
+  <meta name="theme-color" content="#0f0f0d">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Seanna Jackson</span>
+        <span class="brand__sub">Horsemanship</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="approach.html">Approach</a>
+        <a href="programs.html">Programs</a>
+        <a href="about.html" class="is-active" aria-current="page">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm" href="contact.html">Book a Session</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">About Seanna</p>
+        <h1>Horses taught me to slow down.</h1>
+        <p class="lede">
+          Professional horse trainer and holistic horsemanship coach, working with
+          the horses other people had written off.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about">
+
+        <div class="about__media" role="img" aria-label="Seanna Jackson with her horse"></div>
+
+        <div class="about__copy">
+          <h2>Relationship first, always.</h2>
+
+          <p>
+            Seanna Jackson has spent her career working with horses that other
+            people had written off — the spooky ones, the shut-down ones, the ones
+            that simply needed someone to ask differently. Her work blends
+            classical horsemanship with a holistic, welfare-first understanding of
+            how horses actually learn.
+          </p>
+          <p>
+            She trains out of a small private barn and travels throughout the
+            region for clinics and starting colts. When she isn't riding, she's
+            usually watching — with a notebook, and a horse in her line of sight.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="split">
+          <div>
+            <p class="eyebrow">Background</p>
+            <h2>Experience that shows up in the quiet moments.</h2>
+          </div>
+
+          <div class="split-right">
+            <ul class="feature-list">
+              <li>Over a decade starting colts and restarting troubled horses.</li>
+              <li>Clinics and workshops hosted throughout the region.</li>
+              <li>Continued study in equine behavior, learning theory, and welfare.</li>
+              <li>Particular focus on groundwork, trailer loading, and first rides.</li>
+              <li>Work with riders rebuilding confidence after a fall or a hard horse.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="container band__inner">
+        <div>
+          <p class="eyebrow">Next</p>
+          <h2>Let's talk about your horse.</h2>
+        </div>
+        <a class="btn btn--primary" href="contact.html">Get in Touch</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <p>&copy; 2026 Seanna Jackson Horsemanship. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="approach.html">Approach</a>
+        <a href="programs.html">Programs</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+
+</body>
+</html>

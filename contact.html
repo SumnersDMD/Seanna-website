@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Seanna Jackson Horsemanship</title>
+  <meta name="description" content="Get in touch with Seanna Jackson Horsemanship to book a session, ask about colt starting, or host a clinic.">
+  <meta name="theme-color" content="#0f0f0d">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Seanna Jackson</span>
+        <span class="brand__sub">Horsemanship</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="approach.html">Approach</a>
+        <a href="programs.html">Programs</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="is-active" aria-current="page">Contact</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm" href="contact.html">Book a Session</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Get Started</p>
+        <h1>Tell me about you and your horse.</h1>
+        <p class="lede">
+          The best first step is a short conversation — where you're at, what
+          you're hoping for, and how I can help.
+        </p>
+      </div>
+    </section>
+
+    <section class="section contact">
+      <div class="container">
+        <a class="contact__email" href="mailto:hello@seannajackson.com">
+          hello@seannajackson.com
+        </a>
+
+        <div class="contact__details">
+          <div class="contact__item">
+            <h4>Phone</h4>
+            <p><a href="tel:+15555555555">(775) 450-6395 </a></p>
+          </div>
+
+          <div class="contact__item">
+            <h4>Based In</h4>
+            <p>Minden, Nevada</p>
+          </div>
+
+          <div class="contact__item">
+            <h4>Follow</h4>
+            <p>
+              <a href="#" rel="noopener">Instagram</a> &nbsp;·&nbsp;
+              <a href="#" rel="noopener">Facebook</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="container">
+        <div class="split">
+          <div>
+            <p class="eyebrow">Before You Write</p>
+            <h2>A few details help me reply well.</h2>
+          </div>
+
+          <div class="split-right">
+            <ul class="feature-list">
+              <li>Your horse's age, breed, and current level of training.</li>
+              <li>What you're hoping to work on — groundwork, riding, trailer loading, and so on.</li>
+              <li>Your general location and availability.</li>
+              <li>Whether you're interested in private sessions or a clinic.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer">
+      <p>&copy; 2026 Seanna Jackson Horsemanship. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="approach.html">Approach</a>
+        <a href="programs.html">Programs</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('siteHeader');
+    const onScroll = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  </script>
+
+</body>
+</html>
