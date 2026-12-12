@@ -372,6 +372,10 @@ p:last-child { margin-bottom: 0; }
 
 .page-hero .lede { max-width: 50ch; }
 
+.testimonials-page .page-hero .lede {
+  font-size: clamp(1.3rem, 2.6vw, 1.75rem);
+}
+
 /* ============================================================
    8. PILLARS
    ============================================================ */
@@ -522,12 +526,15 @@ p:last-child { margin-bottom: 0; }
 }
 
 .quote {
+  display: flex;
+  flex-direction: column;
   margin: 0;
   padding-top: 28px;
   border-top: 1px solid var(--line);
 }
 
 .quote blockquote {
+  order: 1;
   margin: 0 0 20px;
   font-family: var(--serif);
   font-size: clamp(1.2rem, 2.3vw, 1.55rem);
@@ -542,6 +549,58 @@ p:last-child { margin-bottom: 0; }
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--faint);
+}
+
+.quote__collapsed-caption { order: 2; }
+
+.quote__details {
+  order: 3;
+  margin-top: 20px;
+}
+
+.quote__details[open] ~ .quote__collapsed-caption { display: none; }
+
+.quote__details summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: fit-content;
+  color: var(--accent);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+  list-style: none;
+}
+
+.quote__details summary::-webkit-details-marker { display: none; }
+.quote__details summary::after { content: "+"; font-size: 16px; }
+.quote__details[open] summary { display: none; }
+
+.quote__continuation {
+  padding-top: 18px;
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2.3vw, 1.55rem);
+  font-weight: 300;
+  line-height: 1.45;
+  text-wrap: pretty;
+}
+
+.quote__continuation p {
+  color: var(--text);
+}
+
+.quote__continuation p.quote__expanded-caption {
+  font-family: var(--sans);
+  font-size: 11px;
+  line-height: 1.7;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--faint);
+  max-width: none;
+  margin: 20px 0 0;
 }
 
 @media (min-width: 820px) {
