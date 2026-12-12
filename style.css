@@ -294,6 +294,18 @@ p:last-child { margin-bottom: 0; }
   isolation: isolate;
 }
 
+.hero .container {
+  text-align: center;
+}
+
+.hero__logo {
+  display: block;
+  width: clamp(450px, 72vw, 780px);
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 64px;
+}
+
 .hero__media {
   position: absolute;
   inset: 0;
@@ -326,18 +338,37 @@ p:last-child { margin-bottom: 0; }
   line-height: 1.02;
   letter-spacing: -0.02em;
   max-width: 18ch;
-  margin-bottom: 26px;
+  margin: 0 auto 26px;
 }
 
 .hero .lede {
-  margin-bottom: 38px;
+  color: #6b4d35;
+  margin: 0 auto 38px;
   max-width: 46ch;
 }
 
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 14px;
+}
+
+.barrel-feature {
+  padding-block: clamp(40px, 7vw, 80px);
+}
+
+.barrel-photo {
+  max-width: 900px;
+  aspect-ratio: 1;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.barrel-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 /* ============================================================
@@ -371,6 +402,28 @@ p:last-child { margin-bottom: 0; }
 }
 
 .page-hero .lede { max-width: 50ch; }
+
+.programs-hero .container {
+  text-align: center;
+}
+
+.programs-hero h1,
+.programs-hero .lede {
+  margin-inline: auto;
+}
+
+.programs-photo {
+  max-width: 760px;
+  aspect-ratio: 1;
+  margin: clamp(32px, 5vw, 64px) auto;
+  overflow: hidden;
+}
+
+.programs-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
 .testimonials-page .page-hero .lede {
   font-size: clamp(1.3rem, 2.6vw, 1.75rem);
