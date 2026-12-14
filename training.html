@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="navigation.js" defer></script>
 </head>
 
 <body>
@@ -22,15 +23,20 @@
         <span class="brand__sub">Horsemanship</span>
       </a>
 
-      <nav class="nav__links" aria-label="Primary">
-        <a href="approach.html">Approach</a>
-        <a href="training.html" class="is-active" aria-current="page">Training</a>
-        <a href="about.html">About</a>
-        <a href="testimonials.html">Testimonials</a>
-        <a href="contact.html">Contact</a>
-      </nav>
+      <button class="nav__toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="primary-menu">
+        <span></span>
+      </button>
+      <div class="nav__menu" id="primary-menu">
+        <nav class="nav__links" aria-label="Primary">
+          <a href="approach.html">Approach</a>
+          <a href="training.html" class="is-active" aria-current="page">Training</a>
+          <a href="about.html">About</a>
+          <a href="testimonials.html">Testimonials</a>
+          <a href="contact.html">Contact</a>
+        </nav>
 
-      <a class="btn btn--primary btn--sm" href="contact.html">Book a Session</a>
+        <a class="btn btn--primary btn--sm" href="contact.html">Book a Session</a>
+      </div>
     </div>
   </header>
 
