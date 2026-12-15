@@ -97,6 +97,14 @@ p:last-child { margin-bottom: 0; }
   padding-block: clamp(72px, 10vw, 132px);
 }
 
+.approach-observation-section {
+  padding-bottom: 32px;
+}
+
+.approach-inside-out-section {
+  padding-top: clamp(160px, 14vw, 176px);
+}
+
 .section--soft {
   background: var(--bg-soft);
   border-block: 1px solid var(--line);
@@ -187,12 +195,12 @@ p:last-child { margin-bottom: 0; }
 
 .approach-observation__image {
   width: 75%;
-  margin: 0;
+  margin: 0 auto;
 }
 
 .approach-observation .split-right h2 {
   max-width: none;
-  font-size: 45.3px;
+  font-size: calc(clamp(1.85rem, 4vw, 3rem) - 2pt);
   margin-bottom: 20px;
   white-space: normal;
 }
@@ -204,7 +212,17 @@ p:last-child { margin-bottom: 0; }
 @media (min-width: 860px) {
   .split.approach-observation {
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    grid-template-areas: "image text";
     column-gap: 48px;
+    align-items: center;
+  }
+
+  .approach-observation .split-right {
+    grid-area: text;
+  }
+
+  .approach-observation__image {
+    grid-area: image;
   }
 }
 
