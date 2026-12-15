@@ -102,6 +102,14 @@ p:last-child { margin-bottom: 0; }
   border-block: 1px solid var(--line);
 }
 
+.approach-session-section {
+  padding-block: clamp(36px, 5vw, 66px);
+}
+
+.approach-session-section .eyebrow {
+  font-size: 22px;
+}
+
 .eyebrow {
   font-size: 11px;
   font-weight: 400;
@@ -134,6 +142,70 @@ p:last-child { margin-bottom: 0; }
 .split h2 {
   font-size: clamp(1.85rem, 4vw, 3rem);
   max-width: 16ch;
+}
+
+.approach-inside-out {
+  display: grid;
+  gap: 36px;
+}
+
+.approach-inside-out__copy {
+  max-width: 52ch;
+}
+
+.approach-inside-out__title {
+  grid-column: 1 / -1;
+  max-width: none;
+  font-size: calc(clamp(1.85rem, 4vw, 3rem) - 2pt);
+  text-align: center;
+}
+
+.approach-inside-out__image {
+  margin: 0;
+  overflow: hidden;
+}
+
+.approach-inside-out__image img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (min-width: 860px) {
+  .approach-inside-out {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    column-gap: 88px;
+    row-gap: 20px;
+    align-items: start;
+  }
+
+  .approach-inside-out__title {
+    white-space: nowrap;
+  }
+}
+
+.approach-observation__image {
+  width: 75%;
+  margin: 0;
+}
+
+.approach-observation .split-right h2 {
+  max-width: none;
+  font-size: 45.3px;
+  margin-bottom: 20px;
+  white-space: normal;
+}
+
+.approach-observation__image img {
+  width: 100%;
+}
+
+@media (min-width: 860px) {
+  .split.approach-observation {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    column-gap: 48px;
+  }
 }
 
 .split-right p {
@@ -596,7 +668,7 @@ p:last-child { margin-bottom: 0; }
 
 @media (min-width: 820px) {
   .pillars {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     column-gap: 56px;
   }
 }
