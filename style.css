@@ -1012,6 +1012,44 @@ p:last-child { margin-bottom: 0; }
   display: none;
 }
 
+.booking {
+  margin: auto;
+  width: min(460px, 92vw);
+  padding: 0;
+  color: var(--text);
+  background: var(--bg-soft);
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  text-align: center;
+}
+
+.booking::backdrop { background: rgb(0 0 0 / 72%); }
+.booking__panel { padding: 52px clamp(20px, 5vw, 40px) 36px; }
+.booking h2 { font-size: clamp(1.8rem, 5vw, 2.4rem); }
+.booking__close {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 44px;
+  height: 44px;
+  color: var(--accent);
+  background: transparent;
+  border: 0;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.booking__actions {
+  display: grid;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.booking__secondary { color: var(--accent); border-color: currentColor; }
+.booking__secondary:hover { background: var(--accent-soft); }
+
+.save-contact { margin-top: 32px; }
+
 .contact__email {
   display: inline-block;
   font-family: var(--serif);
@@ -1071,6 +1109,7 @@ p:last-child { margin-bottom: 0; }
 }
 
 .footer {
+  padding-right: 64px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -1079,7 +1118,7 @@ p:last-child { margin-bottom: 0; }
 }
 
 .footer p,
-.footer a {
+.footer__links a {
   font-size: 12px;
   letter-spacing: 0.06em;
   color: var(--faint);
@@ -1087,7 +1126,7 @@ p:last-child { margin-bottom: 0; }
   text-decoration: none;
 }
 
-.footer a:hover { color: var(--muted); }
+.footer__links a:hover { color: var(--muted); }
 
 .footer__links {
   display: flex;
@@ -1098,7 +1137,56 @@ p:last-child { margin-bottom: 0; }
 /* ============================================================
    15. MOTION PREFERENCES
    ============================================================ */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  background: url("images/grain.svg") repeat;
+  opacity: .055;
+}
+
+.scroll-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  height: 2px;
+  z-index: 101;
+  background: var(--accent);
+  transform-origin: left;
+  pointer-events: none;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom));
+  z-index: 95;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  color: var(--accent);
+  background: var(--bg);
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity .2s, visibility .2s, background .2s;
+}
+
+.back-to-top.is-visible { visibility: visible; opacity: 1; }
+.back-to-top:hover { background: var(--accent); color: var(--bg); }
+
+@view-transition { navigation: auto; }
+::view-transition-old(root),
+::view-transition-new(root) { animation-duration: .2s; }
+
 @media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) { animation: none; }
+  ::view-transition-old(root) { display: none; }
   html { scroll-behavior: auto; }
   *, *::before, *::after {
     animation-duration: 0.001ms !important;
