@@ -1,6 +1,9 @@
 const menuToggle = document.querySelector('.nav__toggle');
 const menu = document.getElementById('primary-menu');
 
+const leaveNotice = document.querySelector('.leave-notice');
+leaveNotice?.querySelector('button').addEventListener('click', () => leaveNotice.remove());
+
 function closeMenu() {
   menuToggle.setAttribute('aria-expanded', 'false');
 }
